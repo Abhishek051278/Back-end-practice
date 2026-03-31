@@ -49,6 +49,6 @@ app.get('/api/jokes' , (req, res) => {
 })
 
 app.listen(port, () => {
-  console.log(`Serve at http://localhost: ${port} `);
+  console.log(`Serve at http://localhost:${port} `);
 }
   );
